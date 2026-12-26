@@ -2,7 +2,8 @@
 """Wordless picture: a very proud cat beside a very obvious crime scene.
 
 Pure standard-library procedural illustration. Writes entry.png (1024x1024)
-into $MAKEFUN_OUTPUT_DIR (default /output). Deterministic, no text in image.
+into $MAKEFUN_OUTPUT_DIR (default /output). Deterministic, no text in image:
+the tilted halo says innocent, the muddy paw prints say otherwise.
 """
 import math
 import os

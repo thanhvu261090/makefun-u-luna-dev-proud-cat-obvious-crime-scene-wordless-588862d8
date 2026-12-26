@@ -34,6 +34,7 @@ Output: `$MAKEFUN_OUTPUT_DIR/entry.png` (defaults to `/output`).
 - Tail curled primly around the front paws; one paw still muddy.
 - Crooked picture frame on the wall — a second, smaller crime.
 - Warm sunlit room, patterned rug, terracotta shard and exposed roots.
+- Tilted golden halo: total innocence, allegedly.
 
 ## License
 
